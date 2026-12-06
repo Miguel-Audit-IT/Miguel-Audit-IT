@@ -1,4 +1,4 @@
-[🇪🇸 Leer en Español](README.es.md)
+[ES | Leer en Español](README.es.md)
 
 ### Hi, I'm Miguel A. Jorge C. 👋
 **Certified Public Auditor | IT Audit, Risk & Compliance | Full-Stack & Cloud Builder**

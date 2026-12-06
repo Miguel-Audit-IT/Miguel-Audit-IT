@@ -1,4 +1,4 @@
-[🇺🇸 Read in English](README.md)
+[EN | Read in English](README.md)
 
 ### Hola, soy Miguel A. Jorge C. 👋
 **Contador Auditor Colegiado | Auditoría TI, Riesgo y Cumplimiento | Desarrollador Full-Stack y Cloud**
