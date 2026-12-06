@@ -1,27 +1,27 @@
-### Hola, soy Miguel A. Jorge C. 👋
-**Contador Auditor Colegiado | Estudiante de Ing. en Informática | IT Audit & Software Developer**
+### Hi, I'm Miguel A. Jorge C. 👋
+**Certified Public Auditor | IT Audit, Risk & Compliance | Full-Stack & Cloud Builder**
 
-Especializado en conectar el control interno, el cumplimiento normativo y la auditoría de sistemas con el desarrollo de software moderno, arquitectura cloud y automatización industrial.
-
----
-
-### Áreas de Enfoque
-- **Auditoría TI & Cumplimiento:** Control interno, seguridad de la información, trazabilidad de datos y privacidad por diseño.
-- **Desarrollo Full-Stack & SaaS:** Aplicaciones web escalables con arquitecturas limpias y persistencia relacional.
-- **Cloud & Automatización:** Integración multi-cloud, contenedores e IoT industrial aplicado a seguridad operacional.
+Bridging financial auditing, internal controls, and software engineering to build traceable web applications, cloud architectures, and industrial safety prototypes.
 
 ---
 
-### Stack Tecnológico
-- **Backend & Datos:** Python, Django, Django REST Framework, PostgreSQL, MySQL
+### Core Focus
+- **IT Audit & Controls:** Internal controls, data traceability, regulatory awareness, and privacy-conscious design.
+- **Full-Stack & SaaS Development:** Web applications with Python/Django and TypeScript/React, backed by relational databases.
+- **Cloud & Industrial IoT:** Multi-cloud integration, containerized workflows, and ESP32/Arduino-based safety monitoring prototypes.
+
+---
+
+### Tech Stack
+- **Backend & Data:** Python, Django, Django REST Framework, PostgreSQL, MySQL
 - **Frontend:** TypeScript, React, Vite, Tailwind CSS
-- **Cloud, DevOps & Seguridad:** AWS, Azure, Docker, Linux (Ubuntu / Kali)
-- **IoT & Hardware:** ESP32, Arduino, sistemas HMI / e-LOTO
+- **Cloud, DevOps & Security:** AWS, Azure, Docker, Linux (Ubuntu / Kali)
+- **Hardware & IoT:** ESP32, Arduino, HMI / e-LOTO concepts
 
 ---
 
-### Proyectos Destacados
-- **INAUS Technologies (`inaus-web`):** Plataforma corporativa orientada a servicios de auditoría TI, contabilidad y desarrollo tecnológico.
-- **INAUS Security IoT (`INAUS-Security-IoT`):** Sistema HMI e IoT para control y bloqueo seguro de energías peligrosas (e-LOTO).
-- **Arquitectura Multi-Cloud (`proyecto_multicloud`):** Integración y despliegue distribuido de servicios y bases de datos en la nube.
-- **Óptica Amaru (`Optica_Amaru`):** Plataforma web SaaS para gestión y operación comercial.
+### Highlighted Repositories
+- **inaus-web:** Corporate web platform for INAUS Technologies focused on IT audit, accounting, and compliance.
+- **INAUS-Security-IoT:** Prototype HMI and IoT monitoring workflow for hazardous energy / e-LOTO safety scenarios.
+- **proyecto_multicloud:** Multi-cloud integration and database connectivity experiments across cloud services.
+- **Optica_Amaru:** Web application for optical business and catalog workflows.
